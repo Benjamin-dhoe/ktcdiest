@@ -784,6 +784,14 @@ html {
   border-radius: 8px;
   font-size: 14px;
 }
+/* ===== TIP (light green, club colours) ===== */
+.tsFaqTip {
+  background: #eef5ee;
+  border-left: 4px solid #3f7d4a;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
 /* ===== SUCCESS / NOTE ===== */
 .tsFaqNote {
   background: #ecfdf5;
